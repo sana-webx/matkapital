@@ -1,0 +1,232 @@
+/*
+* Адаптируем редактор в админке к стилям темы
+*/
+
+/* montserrat-regular - latin_cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local(''),
+       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Regular.woff2') format('woff2'),
+       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Regular.woff') format('woff');
+}
+/* montserrat-500 - latin_cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: local(''),
+       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff2') format('woff2'), 
+       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff') format('woff'); 
+}
+/* montserrat-700 - latin_cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local(''),
+       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff2') format('woff2'), 
+       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff') format('woff'); 
+}
+
+body{font-family:'Montserrat', sans-serif;font-size:16px;line-height:1.7;background: #fff; color:#2e363e; font-weight:500}
+b,strong {font-weight:700}
+.edit-post-visual-editor{background-color: #fff !important}
+
+figcaption {
+  color: #999;
+  font-size: 15px;
+  margin: 10px 0 0;
+  padding: 0;
+  text-align: center
+}
+
+img.alignleft, .alignleft img {
+  margin-right: 30px
+}
+
+.aligncenter figcaption, .wp-block-image figcaption{
+text-align: center
+}
+
+img.alignright, .alignright img {
+margin-left: 30px
+}
+
+.alignright figcaption {
+text-align: right
+}
+
+.alignleft figcaption {
+text-align: left
+} 
+
+table th {
+    text-align: left;
+    padding: .9em;
+    font-weight: 800;
+    border: 1px solid #eaeaea;
+    background: #f6f7fb;
+    word-break: normal
+}
+
+table td {
+    font-size: 16px;
+    padding: .9em;
+    border: 1px solid #eaeaea;
+    vertical-align: top;
+    word-break: normal
+}
+
+table tr:nth-of-type(odd) {
+    background: #f6f7fb
+}
+
+table tr:nth-of-type(even) {
+    background: #fff
+}
+
+.wp-block-table {
+    border-collapse: collapse
+}
+
+hr {
+  display: block;
+  width: 100%;
+  height: 1px;
+  border-top: 0 !important;
+  border-bottom: 1px solid #e6e6e6 !important;
+  margin: 30px auto 40px;
+  clear: both
+}
+
+h1 {
+  margin-bottom: 1.2rem;
+  font-size: 2rem
+}
+
+h2 {
+  margin-bottom: 1.2rem;
+  font-size: 1.8rem
+}
+
+h3 {
+  margin-bottom: 1.2rem;
+  font-size: 1.6rem
+}
+
+h4 {
+  margin-bottom: 1.2rem;
+  font-size: 1.5rem
+}
+
+h5 {
+  margin-bottom: 1.2rem;
+  font-size: 1.4rem
+}
+
+h6 {
+  margin-bottom: 1.2rem;
+  font-size: 1.3rem
+}
+
+
+ul {
+  margin: 2rem 0;
+}
+ul li {
+  list-style: none;
+  position: relative;
+  margin-bottom: 0.75rem;
+  padding-left: 1.4rem;
+}
+
+ul li ul {
+  margin: 1rem 0;
+}
+
+ul li::before {
+  content: "";
+  position: absolute;
+  left:0;
+  top: 0.6rem;
+  width: 7px;
+  height: 7px;
+ border-radius: 100%;
+  background-color: #5458d6;
+}
+
+
+ol {
+  list-style: decimal;
+  list-style-position: inside;
+  margin: 2rem 0;
+}
+
+ol li {
+  margin: 0;
+  padding: 0 0 10px 0
+}
+
+ol ol {
+  list-style: upper-alpha
+}
+
+ol ol ol {
+  list-style: lower-roman
+}
+
+ol ol ol ol {
+  list-style: lower-alpha
+}
+
+blockquote {
+  margin: 30px 0 30px;
+  padding: 20px 40px;
+  position: relative;
+  border-left: 2px solid #333;
+  font-weight: 400
+}
+
+blockquote p {
+  margin: 0;
+  font-size: 1.4rem;
+  font-family:'Montserrat';
+}
+
+blockquote cite {
+  font-size: 14px;
+  display: block;
+  margin-top: 20px;
+  font-style: normal;
+  text-align: right
+}
+
+.wp-block-image .alignleft {
+  margin: 0 2rem 1rem 0;
+}
+
+.wp-block-image .alignright {
+  margin: 0 0 1rem 2rem;
+}
+
+.wp-block-image figcaption {
+  font-size: 0.95rem;
+  color: #626e86;
+}
+ 
+
+.wp-block-image .alignright figcaption {
+  text-align: right !important;
+}
+
+.wp-block-gallery li {
+  padding-left: 0
+}
+.wp-block-gallery li:before {
+  display: none;
+}
