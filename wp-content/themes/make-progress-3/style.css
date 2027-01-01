@@ -375,8 +375,8 @@ body {
   font-weight: 500;
   font-display: swap;
   src: local(''),
-       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff2') format('woff2'), 
-       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff') format('woff'); 
+       url('../../../wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff2') format('woff2'), 
+       url('../../../wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff') format('woff'); 
 }
 /* montserrat-700 - latin_cyrillic */
 @font-face {
@@ -385,8 +385,8 @@ body {
   font-weight: 700;
   font-display: swap;
   src: local(''),
-       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff2') format('woff2'), 
-       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff') format('woff'); 
+       url('../../../wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff2') format('woff2'), 
+       url('../../../wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff') format('woff'); 
 }
 
 
@@ -534,7 +534,7 @@ a.btn.btn--ghost::before {
   z-index: 1;
   width: 1.4rem;
   height: 1.4rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/arrow-next.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/arrow-next.svg");
   background-position: center;
   background-size: 1.2rem;
   background-repeat: no-repeat;
@@ -978,7 +978,7 @@ a.site-title__name {
   z-index: 1;
   width: 1.2rem;
   height: 1.2rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/arrow-next-alt.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/arrow-next-alt.svg");
   background-position: center;
   background-size: 1rem;
   background-repeat: no-repeat;
@@ -1174,7 +1174,7 @@ a.subheader-link::before {
   top: 0.3rem;
   width: 1rem;
   height: 1rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/arrow-next-alt.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/arrow-next-alt.svg");
   background-position: center;
   background-size: 1rem;
   background-repeat: no-repeat;
@@ -1394,7 +1394,7 @@ a.subheader-link::before {
   text-decoration: none;
   border: 1px solid var(--light-col);
   border-radius: 50%;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/arrow-down.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/arrow-down.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 1.5rem 1.5rem;
@@ -2138,7 +2138,7 @@ a.subheader-link::before {
   border-radius: 4px;
   width: 2.6rem;
   height: 2.6rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/expand.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/expand.svg");
   background-position: center center;
   background-repeat: no-repeat;
   background-color: rgba(0, 0, 0, 0.3);
@@ -2352,7 +2352,7 @@ a.subheader-link::before {
   border-radius: 100%;
   color: var(--light-col);
   text-decoration: none;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/close-white.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/close-white.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 1.4rem 1.4rem;
@@ -2612,7 +2612,7 @@ a.subheader-link::before {
   top: 1rem;
   width: 1.4rem;
   height: 1.4rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/close.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/close.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -2732,7 +2732,7 @@ a.subheader-link::before {
   top: 1px;
   width: 1rem;
   height: 1rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/folder_open.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/folder_open.svg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -3012,7 +3012,7 @@ a.subheader-link::before {
 }
 
 .wpcf7-acceptance input:checked+span::before {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/checked.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/checked.svg");
   background-position: center;
   background-size: 1.1rem;
   background-repeat: no-repeat;
@@ -3321,7 +3321,7 @@ a.subheader-link::before {
   border-radius: 50%;
   width: 3rem;
   height: 3rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/close-white.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/close-white.svg");
   background-position: center;
   background-size: 1.4rem 1.4rem;
   background-repeat: no-repeat;
@@ -3548,38 +3548,38 @@ a.subheader-link::before {
 }
 
 .share-btns__link--whatsapp {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/whatsapp-color.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/whatsapp-color.svg");
   background-color: #00e47c;
 }
 
 .share-btns__link--vkontakte {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/vkontakte-color.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/vkontakte-color.svg");
   background-size: 20px 20px;
   background-color: #07f;
 }
 
 .share-btns__link--facebook {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/facebook-color.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/facebook-color.svg");
   background-color: #3b5998;
 }
 
 .share-btns__link--telegram {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/telegram-color.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/telegram-color.svg");
   background-color: #08c;
 }
 
 .share-btns__link--twitter {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/twitter-color.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/twitter-color.svg");
   background-color: #14a1e8;
 }
 
 .share-btns__link--odnoklassniki {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/odnoklassniki-color.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/odnoklassniki-color.svg");
   background-color: #ff982c;
 }
 
 .share-btns__link--viber {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/viber-color.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/viber-color.svg");
   background-size: 18px 18px;
   background-color: #6246bc;
 }
@@ -3774,7 +3774,7 @@ a.subheader-link::before {
   z-index: 1;
   width: 1.1rem;
   height: 1.1rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/arrow-next-alt.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/arrow-next-alt.svg");
   background-position: center;
   background-size: 1.1rem 1.1rem;
   background-repeat: no-repeat;
@@ -3886,7 +3886,7 @@ a.subheader-link::before {
   z-index: 1;
   width: 1.2rem;
   height: 1.2rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/update.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/update.svg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -3941,7 +3941,7 @@ a.subheader-link::before {
   top: 4px;
   width: 1rem;
   height: 1rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/author.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/author.svg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -3964,7 +3964,7 @@ a.subheader-link::before {
   top: 3px;
   width: 1rem;
   height: 1rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/message.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/message.svg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -4071,7 +4071,7 @@ blockquote cite {
   top: 0.2rem;
   width: 0.85rem;
   height: 0.85rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/tag-outline.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/tag-outline.svg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -4295,7 +4295,7 @@ img .alignright {
   border: 1px solid var(--rich-border-col);
   border-radius: 6px;
   background-color: var(--light-col);
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/message.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/message.svg");
   background-repeat: no-repeat;
   background-position: center center;
 }
@@ -4700,7 +4700,7 @@ a#cancel-comment-reply-link:before {
 }
 
 .form-checkbox__input:checked+.form-checkbox__text::before {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/checked.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/checked.svg");
   background-position: center;
   background-size: 1.1rem;
   background-repeat: no-repeat;
@@ -5091,24 +5091,24 @@ h1.single-service__title {
 
 
 .cta-link--tel span::before {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/phone.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/phone.svg");
 }
 
 .cta-link--call span::before {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/mail.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/mail.svg");
 }
 
 
 .cta-link--whatsapp span::before {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/whatsapp.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/whatsapp.svg");
 }
 
 .cta-link--telegram span::before {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/social/telegram.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/social/telegram.svg");
 }
 
 .cta-link--max span::before {
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/sprite.svg#max");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/sprite.svg#max");
   background-size: 1.25rem 1.25rem;
 }
 
@@ -5398,7 +5398,7 @@ h1.person-info__title {
   border-radius: 4px;
   width: 2.6rem;
   height: 2.6rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/expand.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/expand.svg");
   background-position: center center;
   background-repeat: no-repeat;
   background-color: rgba(0, 0, 0, 0.3);
@@ -5539,7 +5539,7 @@ h1.person-info__title {
   border: 1px solid var(--rich-border-col);
   border-radius: 6px;
   background-color: var(--light-col);
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/double_quotes_r.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/double_quotes_r.svg");
   background-repeat: no-repeat;
   background-position: center center;
 }
@@ -5611,7 +5611,7 @@ h1.person-info__title {
   z-index: 10;
   width: 3rem;
   height: 3rem;
-  background-image: url("/wp-content/themes/make-progress-3/assets/img/search.svg");
+  background-image: url("../../../wp-content/themes/make-progress-3/assets/img/search.svg");
   background-position: center;
   background-size: 1.5rem;
   background-repeat: no-repeat;
