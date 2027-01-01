@@ -67,7 +67,7 @@
 }
 
 #ctl-options table tr td input[type="checkbox"]::before {
-	background: no-repeat url('https://matkapital.netlify.app/wp-content/plugins/cyr2lat/assets/images/checkbox-off.svg');
+	background: no-repeat url('/wp-content/plugins/cyr2lat/assets/images/checkbox-off.svg');
 	background-size: cover;
 	margin: 0;
 	width: 2.3611rem;
@@ -77,7 +77,7 @@
 }
 
 #ctl-options table tr td input[type="checkbox"]:checked::before {
-	background: no-repeat url('https://matkapital.netlify.app/wp-content/plugins/cyr2lat/assets/images/checkbox-on.svg');
+	background: no-repeat url('/wp-content/plugins/cyr2lat/assets/images/checkbox-on.svg');
 }
 
 #ctl-options fieldset:disabled {

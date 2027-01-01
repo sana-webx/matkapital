@@ -9,8 +9,8 @@
   font-weight: 400;
   font-display: swap;
   src: local(''),
-       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Regular.woff2') format('woff2'),
-       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Regular.woff') format('woff');
+       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Regular.woff2') format('woff2'),
+       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Regular.woff') format('woff');
 }
 /* montserrat-500 - latin_cyrillic */
 @font-face {
@@ -19,8 +19,8 @@
   font-weight: 500;
   font-display: swap;
   src: local(''),
-       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff2') format('woff2'), 
-       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff') format('woff'); 
+       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff2') format('woff2'), 
+       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Medium.woff') format('woff'); 
 }
 /* montserrat-700 - latin_cyrillic */
 @font-face {
@@ -29,8 +29,8 @@
   font-weight: 700;
   font-display: swap;
   src: local(''),
-       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff2') format('woff2'), 
-       url('https://matkapital.netlify.app/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff') format('woff'); 
+       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff2') format('woff2'), 
+       url('/wp-content/themes/make-progress-3/assets/fonts/Montserrat-Bold.woff') format('woff'); 
 }
 
 body{font-family:'Montserrat', sans-serif;font-size:16px;line-height:1.7;background: #fff; color:#2e363e; font-weight:500}
