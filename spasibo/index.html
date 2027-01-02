@@ -323,27 +323,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 данные за сегодня (просмотры, визиты и уникальные посетители)" class="ym-advanced-informer" data-cid="44940052" data-lang="ru"></a>
 <!-- /Yandex.Metrika informer -->
 
-<!-- Yandex.Metrika counter -->
-<script  >
-   
-(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-
-   m[i].l=1*new 
-Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-
-   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", 
-"ym");
-
-   ym(44940052, "init", {
-        clickmap:true,
-        trackLinks:true,
-        accurateTrackBounce:true,
-        webvisor:true
-   });
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/44940052" style="position:absolute; 
-left:-9999px;" alt=""></div></noscript>
-<!-- /Yandex.Metrika counter --></div>  </div><!-- end footer-credits -->
+</div>  </div><!-- end footer-credits -->
 
  
   </div><!-- end section-inner -->
@@ -546,6 +526,94 @@ jQuery(document).ready(function($) {
 });
 /* ]]> */
 </script>
+
+
+
+<!-- ============================================================
+     COOKIE-СОГЛАСИЕ + Яндекс.Метрика (вставлять перед </body>)
+     Счётчик этого сайта загружается только после нажатия «Принять все».
+     Старые блоки счётчика из страниц удалены; при переносе на другой
+     сайт замените METRICA_ID на номер счётчика этого сайта.
+     ============================================================ -->
+<style>
+#cookie-consent{position:fixed;left:0;right:0;bottom:0;z-index:99999;
+  background:#1e1e1e;color:#fff;padding:14px 20px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;
+  font-family:inherit;font-size:15px;line-height:1.4;
+  box-shadow:0 -2px 10px rgba(0,0,0,.25)}
+#cookie-consent p{margin:0;flex:1 1 320px}
+#cookie-consent a{color:#7ec8ff;text-decoration:underline}
+#cookie-consent button{cursor:pointer;border:0;border-radius:4px;
+  padding:9px 18px;font-size:15px;font-family:inherit}
+#cc-accept{background:#4a90d9;color:#fff}
+#cc-accept:hover{background:#3a7cc2}
+#cc-decline{background:transparent;color:#fff;border:1px solid #888}
+#cc-decline:hover{border-color:#fff}
+#cookie-consent.cc-hidden{display:none}
+@media (max-width:600px){#cookie-consent{flex-direction:column;align-items:stretch}
+  #cookie-consent button{width:100%}}
+</style>
+<div id="cookie-consent" class="cc-hidden" role="dialog" aria-live="polite">
+  <p>Мы используем файлы cookie и сервис Яндекс&nbsp;Метрика для корректной работы сайта и анализа посещаемости. Подробнее — в
+    <a href="/policy">Политике обработки персональных данных</a>.</p>
+  <button id="cc-accept" type="button">Принять все</button>
+  <button id="cc-decline" type="button">Только необходимые</button>
+</div>
+<script>
+(function () {
+  var METRICA_ID = 44940052; /* ЗАМЕНИТЕ на номер счётчика этого сайта */
+  var KEY = 'cookie_consent_v1';
+
+  function getChoice() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function saveChoice(v) {
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+  }
+  function loadMetrika() {
+    if (document.getElementById('yandex-metrika-loader')) return;
+    var s = document.createElement('script');
+    s.id = 'yandex-metrika-loader';
+    s.async = true;
+    s.src = 'https://mc.yandex.ru/metrika/tag.js';
+    s.onload = function () {
+      if (typeof ym === 'function') ym(METRICA_ID, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true });
+    };
+    document.head.appendChild(s);
+    var n = document.createElement('noscript');
+    n.innerHTML = '<div><img src="https://mc.yandex.ru/watch/' + METRICA_ID + '" style="position:absolute;left:-9999px" alt=""></div>';
+    document.body.appendChild(n);
+  }
+  function init() {
+    var box = document.getElementById('cookie-consent');
+    if (!box) return;
+    var inf = document.querySelector('.anycode');
+    if (inf && getChoice() !== 'all') inf.style.display = 'none';
+    var choice = getChoice();
+    if (choice === 'all') { loadMetrika(); if (inf) inf.style.display = ''; return; }
+    if (choice === 'necessary') return; /* Метрика не подключается */
+    box.classList.remove('cc-hidden');
+    document.getElementById('cc-accept').addEventListener('click', function () {
+      saveChoice('all'); box.classList.add('cc-hidden'); loadMetrika();
+      if (inf) inf.style.display = '';
+    });
+    document.getElementById('cc-decline').addEventListener('click', function () {
+      saveChoice('necessary'); box.classList.add('cc-hidden');
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+
+  var rb = document.getElementById('cookiesboxreset');
+  if (rb) rb.addEventListener('click', function () {
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    var box = document.getElementById('cookie-consent');
+    if (box) box.classList.remove('cc-hidden');
+  });
+})();
+</script>
+
 
 </body>
 </html>
