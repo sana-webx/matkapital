@@ -5909,3 +5909,38 @@ h1.person-info__title {
     flex-direction: column;
   }
 }
+
+
+ /* я добавил для наш офис и документы */
+
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.custom-subtitle {
+  margin-top: 12px;
+}
+
+.docs-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 212 / 300;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #eee;
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .docs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+#ouroffice {
+  background-color: var(--light-col);
+}
